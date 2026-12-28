@@ -22,4 +22,5 @@ async function productName(page,prdminvalue) {
     const print=await finalname.allInnerTexts();
     
     return print
+    await 
 }
