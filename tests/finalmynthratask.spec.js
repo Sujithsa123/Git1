@@ -23,5 +23,5 @@ async function productName(page,prdminvalue) {
     
     return print
     await 
-    console.log('helo ajay')
+    console.log('helo ajay chandrea')
 }
