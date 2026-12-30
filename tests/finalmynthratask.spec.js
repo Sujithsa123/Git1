@@ -24,4 +24,4 @@ async function productName(page,prdminvalue) {
     return print
     await 
     console.log('helo sujith')
-}
+git}
