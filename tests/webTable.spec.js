@@ -10,4 +10,4 @@ test('webTable',async({page})=>{
     console.log(await page.locator(".table thead tr:nth-child(1)").textContent())
     //allTextContents - all element combines as single string with in the array
     console.log(await page.locator(".table thead tr:nth-child(1)").allTextContents())
-})1
+})
