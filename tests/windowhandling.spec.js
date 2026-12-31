@@ -5,5 +5,5 @@ test("window handling",async({context,page})=>{
     await page.getByPlaceholder('Search Amazon.in').fill('shoes');
     // await page.locator('[id="nav-search-submit-button"]').click()
     
-    await page.waitForTimeout(6000)
+    await page.waitForTimeout(8000)
 })
